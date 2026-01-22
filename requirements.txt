@@ -1,0 +1,24 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+faster-whisper==1.0.3
+
+transformers==4.43.3
+sentencepiece==0.2.0
+
+# ASR2 agreement scoring (Whisper vs wav2vec2)
+jiwer==3.0.3
+
+# Lexical plausibility penalty (rare words like "stires")
+wordfreq==3.1.1
+
+pronouncing==0.2.0
+
+numpy==1.26.4
+soundfile==0.12.1
+librosa==0.10.2.post1
+
+# Transformers ASR runtime
+torch==2.3.1
+torchaudio==2.3.1
