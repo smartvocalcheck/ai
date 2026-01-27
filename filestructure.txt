@@ -3,17 +3,8 @@
 |-- LICENSE
 |-- main.py
 |-- README.md
-|-- recordings
-    |-- audio_2026-01-13_15-16-32_5d81f2.wav
-    |-- audio_2026-01-13_15-16-32_5d81f2.wav.meta.json
-    |-- audio_2026-01-13_15-16-54_d17b6c.wav
-    |-- audio_2026-01-13_15-16-54_d17b6c.wav.meta.json
-    |-- audio_2026-01-13_15-25-01_6fe97b.wav
-    |-- audio_2026-01-13_15-25-01_6fe97b.wav.meta.json
-    |-- audio_2026-01-13_15-31-02_d491c3.wav
-    |-- audio_2026-01-13_15-31-02_d491c3.wav.meta.json
-    |-- audio_2026-01-13_15-34-48_3f485c.wav
-    |-- audio_2026-01-13_15-34-48_3f485c.wav.meta.json
 |-- requirements.txt
+|-- vocal_test
+    |-- no_thanks.mp3
 |-- __pycache__
     |-- main.cpython-310.pyc
